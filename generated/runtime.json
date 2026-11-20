@@ -1,13 +1,13 @@
 {
   "metadata": {
     "schemaVersion": 1,
-    "generatedAt": "2026-10-19T14:25:50.904248+00:00",
+    "generatedAt": "2026-11-20T13:15:07.854787+00:00",
     "rawSource": "python-export",
-    "sourceChangelist": 37952,
+    "sourceChangelist": 40062,
     "sourceRevisionPolicy": "client-stream-max-have",
     "exporter": {
-      "revision": 5,
-      "changelist": 35081
+      "revision": 6,
+      "changelist": 38620
     }
   },
   "vehicles": [
@@ -22,7 +22,7 @@
       "selectable": true,
       "weightKg": 18000,
       "stats": {
-        "MaxHealth": 1000,
+        "MaxHealth": 1050,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 35,
@@ -69,7 +69,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 2.5,
@@ -168,7 +169,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -267,7 +269,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -323,7 +326,7 @@
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 100,
-        "ReloadTime": 15,
+        "ReloadTime": 14,
         "ClipSize": 1,
         "IntraClipReloadTime": 2.5,
         "AbilityWindUpTime": 0,
@@ -339,7 +342,7 @@
         "HullTraverseSpeed": 15,
         "TurretTraverseSpeed": 17,
         "GunTraverseSpeed": 30,
-        "GunMaxDepression": -10,
+        "GunMaxDepression": -7.5,
         "GunMaxElevation": 30,
         "GunMaxHoverTilt": 0,
         "Mass": 100000,
@@ -366,7 +369,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -465,7 +469,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -517,7 +522,7 @@
       "selectable": true,
       "weightKg": 14750,
       "stats": {
-        "MaxHealth": 910,
+        "MaxHealth": 1000,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 55,
@@ -564,7 +569,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -663,7 +669,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -715,7 +722,7 @@
       "selectable": true,
       "weightKg": 17000,
       "stats": {
-        "MaxHealth": 890,
+        "MaxHealth": 950,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 25,
@@ -762,7 +769,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -814,7 +822,7 @@
       "selectable": true,
       "weightKg": 18000,
       "stats": {
-        "MaxHealth": 900,
+        "MaxHealth": 1050,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 25,
@@ -861,7 +869,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -960,7 +969,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1024,7 +1034,7 @@
         "AbilityCost": 25,
         "AbilityCooldown": 10,
         "ShellDamage": 235,
-        "ShellPenetration": 80,
+        "ShellPenetration": 70,
         "MaxSpeed": 45,
         "MaxReverseSpeed": 30,
         "MaxStrafingSpeed": 0,
@@ -1054,12 +1064,13 @@
         "DurabilityRating": 6,
         "AbilityRating": 5,
         "ScoutingRating": 6,
-        "AbilityDuration": 0,
+        "AbilityDuration": 17,
         "MaxTurretRotation": 360,
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1111,7 +1122,7 @@
       "selectable": true,
       "weightKg": 11000,
       "stats": {
-        "MaxHealth": 825,
+        "MaxHealth": 950,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 35,
@@ -1158,7 +1169,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1257,7 +1269,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1356,7 +1369,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1408,7 +1422,7 @@
       "selectable": true,
       "weightKg": 17500,
       "stats": {
-        "MaxHealth": 950,
+        "MaxHealth": 1000,
         "MaxAbilityResource": 100,
         "VisionRadius": 400,
         "DetectionRadius": 55,
@@ -1455,7 +1469,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1463,7 +1478,7 @@
       },
       "ability": {
         "name": "Snitch",
-        "description": "Launch a tracking snitch droid that flies at and pings the closest unspotted enemy within 200m. Loiters at its initial location if no enemies are found.",
+        "description": "Launch a tracking snitch droid that flies at and spots the closest unspotted enemy within 400m. Loiters at its initial location if no enemies are found.",
         "icon": "/Game/UI/HUD/Textures/T_UI_HUD_KillConfirm.T_UI_HUD_KillConfirm"
       },
       "loadout": {
@@ -1554,7 +1569,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1593,6 +1609,106 @@
       "source": {
         "tankKey": "Gameplay.Vehicle.Recall",
         "vehicleUiKey": "Gameplay.Vehicle.Recall"
+      }
+    },
+    {
+      "id": "terrapin",
+      "key": "Gameplay.Vehicle.Terrapin",
+      "slug": "terrapin",
+      "name": "Terrapin",
+      "classId": "heavy",
+      "classLabel": "Heavy",
+      "isWorkInProgress": true,
+      "selectable": true,
+      "weightKg": 55000,
+      "stats": {
+        "MaxHealth": 1450,
+        "MaxAbilityResource": 100,
+        "VisionRadius": 400,
+        "DetectionRadius": 90,
+        "ReloadTime": 14,
+        "ClipSize": 1,
+        "IntraClipReloadTime": 2.5,
+        "AbilityWindUpTime": 2,
+        "AbilityWindDownTime": 0,
+        "AbilityCost": 50,
+        "AbilityCooldown": 15,
+        "ShellDamage": 375,
+        "ShellPenetration": 85,
+        "MaxSpeed": 24,
+        "MaxReverseSpeed": 14,
+        "MaxStrafingSpeed": 0,
+        "AccelerationTime": 2,
+        "HullTraverseSpeed": 20,
+        "TurretTraverseSpeed": 35,
+        "GunTraverseSpeed": 30,
+        "GunMaxDepression": -10,
+        "GunMaxElevation": 25,
+        "GunMaxHoverTilt": 0,
+        "Mass": 55000,
+        "ShellVelocity": 900,
+        "BaseDispersionPenalty": 0.1899999976158142,
+        "MovementDispersionPenalty": 1.5,
+        "HullTraverseDispersionPenalty": 0.699999988079071,
+        "TurretTraverseDispersionPenalty": 0.4000000059604645,
+        "FiringDispersionPenalty": 1.5,
+        "DispersionReductionSpeed": 0.6000000238418579,
+        "InitialAbilityResource": 33,
+        "AltAmmoCountOne": 2,
+        "AltAmmoCountTwo": 0,
+        "AltAmmoCountThree": 0,
+        "ProxyVisionRadius": 35,
+        "CamoPercentage": 2,
+        "DifficultyRating": 4,
+        "FirepowerRating": 8,
+        "DurabilityRating": 7,
+        "AbilityRating": 1,
+        "ScoutingRating": 1,
+        "AbilityDuration": 20,
+        "MaxTurretRotation": 20,
+        "NumAmmunitionSlots": 4,
+        "SpottedTime": 7,
+        "CaptureZoneSpeedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
+        "StartingSecondaryShellsMultiplier": 1,
+        "StartingTertiaryShellsMultiplier": 1,
+        "ShellSwapTime": 4,
+        "PreciseDispersionTime": 5
+      },
+      "ability": {
+        "name": "Armored Shell",
+        "description": "Engages the vehicle's secondary armor configuration, increasing protection. Lasts until 3 blocked shots, or cancelled.",
+        "icon": "/Game/UI/_Shared/Textures/Icon_Gameplay/T_UI_Icon_Game_Blocked.T_UI_Icon_Game_Blocked"
+      },
+      "loadout": {
+        "componentSlotCount": 3,
+        "ammoSlotCount": 3,
+        "defaultAmmoIds": [
+          "standard",
+          "standard",
+          "standard"
+        ],
+        "previewAmmoSlot": 0,
+        "talentTreeId": "terrapin"
+      },
+      "nativeComponents": [
+        {
+          "componentId": "senseoverdrive",
+          "level": 3
+        },
+        {
+          "componentId": "repairmechanism",
+          "level": 6
+        },
+        {
+          "componentId": "agitator",
+          "level": 10
+        }
+      ],
+      "source": {
+        "tankKey": "Gameplay.Vehicle.Terrapin",
+        "vehicleUiKey": "Gameplay.Vehicle.Terrapin"
       }
     },
     {
@@ -1653,7 +1769,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1752,7 +1869,8 @@
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
         "CaptureZoneSpeedMultiplier": 1,
-        "CaptureZoneShellsGainedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
         "StartingSecondaryShellsMultiplier": 1,
         "StartingTertiaryShellsMultiplier": 1,
         "ShellSwapTime": 4,
@@ -1760,7 +1878,7 @@
       },
       "ability": {
         "name": "Heal",
-        "description": "Charges up a healing shot that repairs any tank hit for 150% of base Shell Damage. The charge up process also heals you for 30% of base Shell Damage.",
+        "description": "Charges up a healing shot that repairs any tank hit for 160% of base Shell Damage. The charge up process also heals you for 30% of base Shell Damage.",
         "icon": "/TyrVehicleHealer/UI/T_UI_AbilityIcons_Heal.T_UI_AbilityIcons_Heal"
       },
       "loadout": {
@@ -2058,7 +2176,7 @@
       "categoryId": "durability",
       "category": "Durability",
       "pointValues": [
-        0.006000000052154064
+        0.003000000026077032
       ],
       "tagIds": [
         "Gameplay.Components.Categories.Durability"
@@ -2135,6 +2253,10 @@
       "nativeVehicles": [
         {
           "vehicleId": "ram",
+          "level": 6
+        },
+        {
+          "vehicleId": "terrapin",
           "level": 6
         }
       ],
@@ -2248,6 +2370,10 @@
         {
           "vehicleId": "drone",
           "level": 6
+        },
+        {
+          "vehicleId": "terrapin",
+          "level": 10
         }
       ],
       "source": {
@@ -2584,8 +2710,8 @@
       "key": "Gameplay.Components.DriftSparker",
       "slug": "drift-sparker",
       "name": "DRIFT SPARKER",
-      "description": "Increases your Max Speed by value with greatly increased acceleration for 3 seconds after Powersliding or Hoverdrifting.",
-      "descriptionTemplate": "Increases your Max Speed by {LevelValuePercentMultiplyIncrease} with greatly increased acceleration for 3 seconds after Powersliding or Hoverdrifting.",
+      "description": "Increases your Max Speed by value with greatly increased acceleration for 3 seconds after Powersliding or Hoverdrifting",
+      "descriptionTemplate": "Increases your Max Speed by {LevelValuePercentMultiplyIncrease} with greatly increased acceleration for 3 seconds after Powersliding or Hoverdrifting",
       "valueTokens": [
         "LevelValuePercentMultiplyIncrease"
       ],
@@ -2635,8 +2761,8 @@
       "key": "Gameplay.Components.Duplicator",
       "slug": "duplicator",
       "name": "DUPLICATOR",
-      "description": "Increases base Shell Damage by <bold>5 and <bold>Doubles the number of shells gained from all sources",
-      "descriptionTemplate": "Increases base Shell Damage by <bold>5 and <bold>Doubles the number of shells gained from all sources",
+      "description": "Increases base Shell Damage by <bold>5 and <bold>Doubles the number of secondary shells gained from all sources",
+      "descriptionTemplate": "Increases base Shell Damage by <bold>5 and <bold>Doubles the number of secondary shells gained from all sources",
       "valueTokens": [],
       "icon": "/Game/UI/_Shared/Textures/Icon_Components/Temp/T_UI_Components_Duplicator.T_UI_Components_Duplicator",
       "categoryId": "firepower",
@@ -2824,8 +2950,8 @@
       "key": "Gameplay.Components.Fabricator",
       "slug": "fabricator",
       "name": "FABRICATOR",
-      "description": "Generates value Secondary and Tertiary Shells every 60 seconds",
-      "descriptionTemplate": "Generates {LevelValue} Secondary and Tertiary Shells every 60 seconds",
+      "description": "Generates value Tertiary Shells every 60 seconds",
+      "descriptionTemplate": "Generates {LevelValue} Tertiary Shells every 60 seconds",
       "valueTokens": [
         "LevelValue"
       ],
@@ -2976,7 +3102,7 @@
       "categoryId": "durability",
       "category": "Durability",
       "pointValues": [
-        85
+        95
       ],
       "tagIds": [
         "Gameplay.Components.Categories.Durability"
@@ -3608,8 +3734,8 @@
       "key": "Gameplay.Components.RelentlessAdapter",
       "slug": "relentless-adapter",
       "name": "RELENTLESS ADAPTER",
-      "description": "Increases Max Health by value and heals for the same amount when one of your modules is damaged",
-      "descriptionTemplate": "Increases Max Health by {LevelValue} and heals for the same amount when one of your modules is damaged",
+      "description": "Increases Max Health by value and heals for the same amount when an enemy successfully damages one of your modules.",
+      "descriptionTemplate": "Increases Max Health by {LevelValue} and heals for the same amount when an enemy successfully damages one of your modules.",
       "valueTokens": [
         "LevelValue"
       ],
@@ -3691,6 +3817,10 @@
         {
           "vehicleId": "slow",
           "level": 10
+        },
+        {
+          "vehicleId": "terrapin",
+          "level": 3
         }
       ],
       "source": {
@@ -3814,8 +3944,8 @@
       "key": "Gameplay.Components.ShellStabilizer",
       "slug": "shell-stabilizer",
       "name": "SHELL STABILIZER",
-      "description": "Increases base Shell Damage By value while you're stationary",
-      "descriptionTemplate": "Increases base Shell Damage By {LevelValue} while you're stationary",
+      "description": "Increases base Shell Damage by value while you're stationary",
+      "descriptionTemplate": "Increases base Shell Damage by {LevelValue} while you're stationary",
       "valueTokens": [
         "LevelValue"
       ],
@@ -4188,7 +4318,7 @@
       "categoryId": "firepower",
       "category": "Firepower",
       "pointValues": [
-        1
+        1.5
       ],
       "tagIds": [
         "Gameplay.Components.Categories.Firepower"
@@ -4463,6 +4593,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Stealth.Talent003"
+      }
+    },
+    {
+      "id": "terrapin-talent022",
+      "key": "Gameplay.TalentTree.Terrapin.Talent022",
+      "slug": "terrapin-talent022-ability-cooldown",
+      "name": "Ability Cooldown",
+      "description": "Reduces Ability Cooldown by value seconds (-value seconds per point)",
+      "descriptionTemplate": "Reduces Ability Cooldown by {LevelValueAbs} seconds (-{PointValueAbs} seconds per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_AbilityCooldown.T_UI_Talents_AbilityCooldown",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        -0.6000000238418579,
+        -1.2000000476837158,
+        -1.7999999523162842,
+        -2.4000000953674316,
+        -3
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-abilitycooldownflat-ge-abilitycooldownflat"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_AbilityCooldownFlat.GE_AbilityCooldownFlat_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-abilitycooldownflat-ge-abilitycooldownflat",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_AbilityCooldownFlat.GE_AbilityCooldownFlat_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent022"
       }
     },
     {
@@ -5504,6 +5676,48 @@
       }
     },
     {
+      "id": "terrapin-talent020",
+      "key": "Gameplay.TalentTree.Terrapin.Talent020",
+      "slug": "terrapin-talent020-aim-speed",
+      "name": "Aim Speed",
+      "description": "Increases Aim Speed by value (+value per point)",
+      "descriptionTemplate": "Increases Aim Speed by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Aim Speed is how quickly your aim reticle shrinks in size and becomes accurate.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_AimSpeed.T_UI_Talents_AimSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1.0499999523162842,
+        1.100000023841858,
+        1.149999976158142,
+        1.2000000476837158,
+        1.25
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-aimspeed-ge-aimspeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_AimSpeed.GE_AimSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-aimspeed-ge-aimspeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_AimSpeed.GE_AimSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent020"
+      }
+    },
+    {
       "id": "vanguard-talent007",
       "key": "Gameplay.TalentTree.Vanguard.Talent007",
       "slug": "vanguard-talent007-aim-speed",
@@ -6026,6 +6240,48 @@
       }
     },
     {
+      "id": "terrapin-talent011",
+      "key": "Gameplay.TalentTree.Terrapin.Talent011",
+      "slug": "terrapin-talent011-base-aiming-dispersion",
+      "name": "Base Aiming Dispersion",
+      "description": "Reduces base Aiming Dispersion by value (-value per point)",
+      "descriptionTemplate": "Reduces base Aiming Dispersion by {LevelValuePercentMultiplyDecrease} (-{PointValuePercentMultiplyDecrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyDecrease",
+        "PointValuePercentMultiplyDecrease"
+      ],
+      "supplementalDescription": "Base Aiming Dispersion is how inaccurate your shot is while stationary and fully aimed.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BaseAimingDispersion.T_UI_Talents_BaseAimingDispersion",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.9700000286102295,
+        0.9399999976158142,
+        0.9100000262260437,
+        0.8799999952316284,
+        0.8500000238418579
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-baseaimingdispersion-ge-baseaimingdispersion"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BaseAimingDispersion.GE_BaseAimingDispersion_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-baseaimingdispersion-ge-baseaimingdispersion",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BaseAimingDispersion.GE_BaseAimingDispersion_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent011"
+      }
+    },
+    {
       "id": "deadeye-talent027",
       "key": "Gameplay.TalentTree.Deadeye.Talent027",
       "slug": "deadeye-talent027-bold-elevation",
@@ -6290,6 +6546,45 @@
       }
     },
     {
+      "id": "terrapin-talent009",
+      "key": "Gameplay.TalentTree.Terrapin.Talent009",
+      "slug": "terrapin-talent009-bounce-energy",
+      "name": "Bounce Energy",
+      "description": "Amplifies Energy gain from bouncing enemy shots by value (+value per point)",
+      "descriptionTemplate": "Amplifies Energy gain from bouncing enemy shots by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Bouncing shots generates 0.5% of the blocked value as energy by default",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BounceEnergy2.T_UI_Talents_BounceEnergy2",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        1.2999999523162842,
+        1.600000023841858
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent009"
+      }
+    },
+    {
       "id": "seeker-talent026",
       "key": "Gameplay.TalentTree.Seeker.Talent026",
       "slug": "seeker-talent026-bounty-droid",
@@ -6300,7 +6595,7 @@
         "LevelValue"
       ],
       "supplementalDescription": "",
-      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_SeekerSwarmKeystone.T_UI_Talents_SeekerSwarmKeystone",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_SeekerBountyKeystone.T_UI_SeekerBountyKeystone",
       "type": "Event",
       "maxPoints": 1,
       "pointValues": [
@@ -7085,6 +7380,48 @@
       }
     },
     {
+      "id": "terrapin-talent018",
+      "key": "Gameplay.TalentTree.Terrapin.Talent018",
+      "slug": "terrapin-talent018-damage-taken-energy",
+      "name": "Damage Taken Energy",
+      "description": "Amplifies Energy gain from taking damage by value (+value per point)",
+      "descriptionTemplate": "Amplifies Energy gain from taking damage by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Taking damage generates 0.5% of the damage taken as Energy",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_DamageTakenEnergy.T_UI_Talents_DamageTakenEnergy",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1.2699999809265137,
+        1.5399999618530273,
+        1.809999942779541,
+        2.0799999237060547,
+        2.3499999046325684
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-damagetakenenergypercentmultiply-ge-damagetakenenergypercentmultiply"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_DamageTakenEnergyPercentMultiply.GE_DamageTakenEnergyPercentMultiply_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-damagetakenenergypercentmultiply-ge-damagetakenenergypercentmultiply",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_DamageTakenEnergyPercentMultiply.GE_DamageTakenEnergyPercentMultiply_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent018"
+      }
+    },
+    {
       "id": "drone-talent026",
       "key": "Gameplay.TalentTree.Drone.Talent026",
       "slug": "drone-talent026-drone-damage-amplification",
@@ -7662,6 +7999,45 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Sonar.Talent012"
+      }
+    },
+    {
+      "id": "terrapin-talent010",
+      "key": "Gameplay.TalentTree.Terrapin.Talent010",
+      "slug": "terrapin-talent010-hard-surface-speed",
+      "name": "Hard Surface Speed",
+      "description": "Increases Max Speed on roads and hard surfaces by value (+value per point)",
+      "descriptionTemplate": "Increases Max Speed on roads and hard surfaces by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_RoadHardTerrainSpeed.T_UI_Talents_RoadHardTerrainSpeed",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        1.024999976158142,
+        1.0499999523162842
+      ],
+      "eventTags": [
+        "Gameplay.Event.WhileOnHardSurface"
+      ],
+      "effectIds": [
+        "ge-maxspeedpercent-ge-maxspeedpercent"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedPercent.GE_MaxSpeedPercent_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.WhileOnHardSurface",
+          "effectId": "ge-maxspeedpercent-ge-maxspeedpercent",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedPercent.GE_MaxSpeedPercent_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent010"
       }
     },
     {
@@ -8411,6 +8787,48 @@
       }
     },
     {
+      "id": "terrapin-talent008",
+      "key": "Gameplay.TalentTree.Terrapin.Talent008",
+      "slug": "terrapin-talent008-hull-rotation-speed",
+      "name": "Hull Rotation Speed",
+      "description": "Increases Hull Rotation Speed by value (+value per point)",
+      "descriptionTemplate": "Increases Hull Rotation Speed by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Hull Rotation Speed is how fast you can rotate your vehicle's hull",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_HullTraverse.T_UI_Talents_HullTraverse",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1.0299999713897705,
+        1.059999942779541,
+        1.090000033378601,
+        1.1200000047683716,
+        1.149999976158142
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-hulltraversespeed-ge-hulltraversespeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseSpeed.GE_HullTraverseSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-hulltraversespeed-ge-hulltraversespeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseSpeed.GE_HullTraverseSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent008"
+      }
+    },
+    {
       "id": "vanguard-talent002",
       "key": "Gameplay.TalentTree.Vanguard.Talent002",
       "slug": "vanguard-talent002-hull-rotation-speed",
@@ -8639,7 +9057,7 @@
         "LevelValuePercent"
       ],
       "supplementalDescription": "",
-      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_SeekerSprintKeystone.T_UI_Talents_SeekerSprintKeystone",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_SeekerMarkKeystone.T_UI_Talents_SeekerMarkKeystone",
       "type": "Event",
       "maxPoints": 1,
       "pointValues": [
@@ -8851,6 +9269,45 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Stealth.Talent018"
+      }
+    },
+    {
+      "id": "terrapin-talent012",
+      "key": "Gameplay.TalentTree.Terrapin.Talent012",
+      "slug": "terrapin-talent012-max-energy",
+      "name": "Max Energy",
+      "description": "Increases Max Energy by value (+value per point)",
+      "descriptionTemplate": "Increases Max Energy by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxEnergy.T_UI_Talents_MaxEnergy",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        15,
+        30
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxenergy-ge-maxenergy"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxEnergy.GE_MaxEnergy_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxenergy-ge-maxenergy",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxEnergy.GE_MaxEnergy_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent012"
       }
     },
     {
@@ -9761,6 +10218,48 @@
       }
     },
     {
+      "id": "terrapin-talent005",
+      "key": "Gameplay.TalentTree.Terrapin.Talent005",
+      "slug": "terrapin-talent005-max-health",
+      "name": "Max Health",
+      "description": "Increases Max Health by value (+value per point)",
+      "descriptionTemplate": "Increases Max Health by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxHealth.T_UI_Talents_MaxHealth",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        30,
+        60,
+        90,
+        120,
+        150
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxhealth-ge-maxhealth"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth.GE_MaxHealth_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxhealth-ge-maxhealth",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth.GE_MaxHealth_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent005"
+      }
+    },
+    {
       "id": "vanguard-talent019",
       "key": "Gameplay.TalentTree.Vanguard.Talent019",
       "slug": "vanguard-talent019-max-health",
@@ -9879,6 +10378,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Wall.Talent009"
+      }
+    },
+    {
+      "id": "terrapin-talent015",
+      "key": "Gameplay.TalentTree.Terrapin.Talent015",
+      "slug": "terrapin-talent015-max-health-ii",
+      "name": "Max Health II",
+      "description": "Increases Max Health by value (+value per point)",
+      "descriptionTemplate": "Increases Max Health by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxHealth.T_UI_Talents_MaxHealth",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxhealth2-ge-maxhealth2"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth2.GE_MaxHealth2_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxhealth2-ge-maxhealth2",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth2.GE_MaxHealth2_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent015"
       }
     },
     {
@@ -10128,6 +10669,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Sonar.Talent003"
+      }
+    },
+    {
+      "id": "terrapin-talent004",
+      "key": "Gameplay.TalentTree.Terrapin.Talent004",
+      "slug": "terrapin-talent004-max-reverse-speed",
+      "name": "Max Reverse Speed",
+      "description": "Increases Max Reverse Speed by value kph (+value per point)",
+      "descriptionTemplate": "Increases Max Reverse Speed by {LevelValue} kph (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxReverseSpeed.T_UI_Talents_MaxReverseSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.7599999904632568,
+        1.5199999809265137,
+        2.2799999713897705,
+        3.0399999618530273,
+        3.799999952316284
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxreversespeed-ge-maxreversespeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxReverseSpeed.GE_MaxReverseSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxreversespeed-ge-maxreversespeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxReverseSpeed.GE_MaxReverseSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent004"
       }
     },
     {
@@ -10700,6 +11283,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Stealth.Talent001"
+      }
+    },
+    {
+      "id": "terrapin-talent013",
+      "key": "Gameplay.TalentTree.Terrapin.Talent013",
+      "slug": "terrapin-talent013-max-speed",
+      "name": "Max Speed",
+      "description": "Increases Max Speed by value kph (+value kph per point)",
+      "descriptionTemplate": "Increases Max Speed by {LevelValue} kph (+{PointValue} kph per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxSpeed.T_UI_Talents_MaxSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxspeedflat-ge-maxspeedflat"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedFlat.GE_MaxSpeedFlat_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxspeedflat-ge-maxspeedflat",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedFlat.GE_MaxSpeedFlat_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent013"
       }
     },
     {
@@ -11283,6 +11908,45 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Stealth.Talent016"
+      }
+    },
+    {
+      "id": "terrapin-talent014",
+      "key": "Gameplay.TalentTree.Terrapin.Talent014",
+      "slug": "terrapin-talent014-module-damage",
+      "name": "Module Damage",
+      "description": "Increases damage against modules by value (+value per point)",
+      "descriptionTemplate": "Increases damage against modules by {LevelValuePercent} (+{PointValuePercent} per point)",
+      "valueTokens": [
+        "LevelValuePercent",
+        "PointValuePercent"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ModuleDamage.T_UI_Talents_ModuleDamage",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        0.02500000037252903,
+        0.05000000074505806
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-moduledamagepercent-ge-moduledamagepercent"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ModuleDamagePercent.GE_ModuleDamagePercent_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-moduledamagepercent-ge-moduledamagepercent",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ModuleDamagePercent.GE_ModuleDamagePercent_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent014"
       }
     },
     {
@@ -12067,6 +12731,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Bush.Talent018"
+      }
+    },
+    {
+      "id": "terrapin-talent023",
+      "key": "Gameplay.TalentTree.Terrapin.Talent023",
+      "slug": "terrapin-talent023-penetration-reload-reduction",
+      "name": "Penetration Reload Reduction",
+      "description": "Penetrating an enemy speeds up your active reload by value seconds (-value seconds per point)",
+      "descriptionTemplate": "Penetrating an enemy speeds up your active reload by {LevelValueAbs} seconds (-{PointValueAbs} seconds per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "An active reload is when your reload is currently counting down.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ReloadingReverseSpeed.T_UI_Talents_ReloadingReverseSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        -0.20000000298023224,
+        -0.4000000059604645,
+        -0.6000000238418579,
+        -0.800000011920929,
+        -1
+      ],
+      "eventTags": [
+        "Gameplay.Event.OnHit"
+      ],
+      "effectIds": [
+        "ge-activereloadtime-ge-activereloadtime"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ActiveReloadTime.GE_ActiveReloadTime_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.OnHit",
+          "effectId": "ge-activereloadtime-ge-activereloadtime",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ActiveReloadTime.GE_ActiveReloadTime_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent023"
       }
     },
     {
@@ -13468,6 +14174,45 @@
       }
     },
     {
+      "id": "terrapin-talent002",
+      "key": "Gameplay.TalentTree.Terrapin.Talent002",
+      "slug": "terrapin-talent002-repair-speed",
+      "name": "Repair Speed",
+      "description": "Increases Module Repair Speed by value (-value per point)",
+      "descriptionTemplate": "Increases Module Repair Speed by {LevelValuePercentMultiplyDecrease} (-{PointValuePercentMultiplyDecrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyDecrease",
+        "PointValuePercentMultiplyDecrease"
+      ],
+      "supplementalDescription": "Tracks are an example of a module affected by this",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_RepairSpeed.T_UI_Talents_RepairSpeed",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-repairspeed-ge-repairspeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_RepairSpeed.GE_RepairSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-repairspeed-ge-repairspeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_RepairSpeed.GE_RepairSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent002"
+      }
+    },
+    {
       "id": "slow-talent023",
       "key": "Gameplay.TalentTree.Slow.Talent023",
       "slug": "slow-talent023-repulsor-duration",
@@ -14250,6 +14995,48 @@
       }
     },
     {
+      "id": "terrapin-talent003",
+      "key": "Gameplay.TalentTree.Terrapin.Talent003",
+      "slug": "terrapin-talent003-secondary-shells",
+      "name": "Secondary Shells",
+      "description": "Increases Starting Secondary Shells by value (+value per point)",
+      "descriptionTemplate": "Increases Starting Secondary Shells by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "Your vehicle starts each match with 2 Secondary Shells baseline. Vehicles with larger clip sizes receive more shells",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_StartingSecondaryShells.T_UI_Talents_StartingSecondaryShells",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-startingsecondaryshells-ge-startingsecondaryshells"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingSecondaryShells.GE_StartingSecondaryShells_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-startingsecondaryshells-ge-startingsecondaryshells",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingSecondaryShells.GE_StartingSecondaryShells_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent003"
+      }
+    },
+    {
       "id": "vanguard-talent001",
       "key": "Gameplay.TalentTree.Vanguard.Talent001",
       "slug": "vanguard-talent001-secondary-shells",
@@ -14397,6 +15184,33 @@
       "effectBindings": [],
       "source": {
         "key": "Gameplay.TalentTree.Vanguard.Talent026"
+      }
+    },
+    {
+      "id": "terrapin-talent027",
+      "key": "Gameplay.TalentTree.Terrapin.Talent027",
+      "slug": "terrapin-talent027-shell-break",
+      "name": "Shell Break",
+      "description": "Gain value Energy whenever Armored Shell is broken by enemy fire",
+      "descriptionTemplate": "Gain {LevelValue} Energy whenever Armored Shell is broken by enemy fire",
+      "valueTokens": [
+        "LevelValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BounceEnergy.T_UI_Talents_BounceEnergy",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        6
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [],
+      "effectPaths": [],
+      "effectBindings": [],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent027"
       }
     },
     {
@@ -15025,6 +15839,48 @@
       }
     },
     {
+      "id": "terrapin-talent019",
+      "key": "Gameplay.TalentTree.Terrapin.Talent019",
+      "slug": "terrapin-talent019-shell-damage",
+      "name": "Shell Damage",
+      "description": "Increases base Shell Damage by value (+value per point)",
+      "descriptionTemplate": "Increases base Shell Damage by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ShellDamage.T_UI_Talents_ShellDamage",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-shelldamage-ge-shelldamage"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellDamage.GE_ShellDamage_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-shelldamage-ge-shelldamage",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellDamage.GE_ShellDamage_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent019"
+      }
+    },
+    {
       "id": "vanguard-talent014",
       "key": "Gameplay.TalentTree.Vanguard.Talent014",
       "slug": "vanguard-talent014-shell-damage",
@@ -15386,6 +16242,46 @@
       }
     },
     {
+      "id": "terrapin-talent006",
+      "key": "Gameplay.TalentTree.Terrapin.Talent006",
+      "slug": "terrapin-talent006-shell-swap-time",
+      "name": "Shell Swap Time",
+      "description": "Reduces Shell Swap Time by value seconds (-value seconds per point)",
+      "descriptionTemplate": "Reduces Shell Swap Time by {LevelValueAbs} seconds (-{PointValueAbs} seconds per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "Shell Swap Time is how long it takes to switch to an alternate shell type like Secondary or Tertiary",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ShellSwapTime.T_UI_Talents_ShellSwapTime",
+      "type": "Event",
+      "maxPoints": 3,
+      "pointValues": [
+        -1.149999976158142,
+        -2.299999952316284,
+        -3.450000047683716
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-shellswaptime-ge-shellswaptime"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellSwapTime.GE_ShellSwapTime_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-shellswaptime-ge-shellswaptime",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellSwapTime.GE_ShellSwapTime_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent006"
+      }
+    },
+    {
       "id": "vtol-talent015",
       "key": "Gameplay.TalentTree.Vtol.Talent015",
       "slug": "vtol-talent015-shell-swap-time",
@@ -15740,6 +16636,33 @@
       }
     },
     {
+      "id": "terrapin-talent026",
+      "key": "Gameplay.TalentTree.Terrapin.Talent026",
+      "slug": "terrapin-talent026-shelled-reload",
+      "name": "Shelled Reload",
+      "description": "Reduces Reload Time by value while Armored Shell is active",
+      "descriptionTemplate": "Reduces Reload Time by {LevelValuePercentMultiplyDecrease} while Armored Shell is active",
+      "valueTokens": [
+        "LevelValuePercentMultiplyDecrease"
+      ],
+      "supplementalDescription": "Only reloads that begin while the armor is up are affected.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ReloadTime.T_UI_Talents_ReloadTime",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        0.8999999761581421
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [],
+      "effectPaths": [],
+      "effectBindings": [],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent026"
+      }
+    },
+    {
       "id": "canopener-talent026",
       "key": "Gameplay.TalentTree.CanOpener.Talent026",
       "slug": "canopener-talent026-siege-amplification",
@@ -16051,6 +16974,46 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Seeker.Talent015"
+      }
+    },
+    {
+      "id": "terrapin-talent024",
+      "key": "Gameplay.TalentTree.Terrapin.Talent024",
+      "slug": "terrapin-talent024-spotted-speed",
+      "name": "Spotted Speed",
+      "description": "Max forward and reverse speeds are briefly increased by value when spotted (+value per point)",
+      "descriptionTemplate": "Max forward and reverse speeds are briefly increased by {LevelValuePercentMultiplyIncrease} when spotted (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_SpottedSpeed.T_UI_Talents_SpottedSpeed",
+      "type": "Event",
+      "maxPoints": 3,
+      "pointValues": [
+        1.0499999523162842,
+        1.100000023841858,
+        1.149999976158142
+      ],
+      "eventTags": [
+        "Gameplay.Event.OnSpotted"
+      ],
+      "effectIds": [
+        "ge-maxspeedandmaxreversespeedpercenttimed-ge-maxspeedandmaxreversespeedpercenttimed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedAndMaxReverseSpeedPercentTimed.GE_MaxSpeedAndMaxReverseSpeedPercentTimed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.OnSpotted",
+          "effectId": "ge-maxspeedandmaxreversespeedpercenttimed-ge-maxspeedandmaxreversespeedpercenttimed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedAndMaxReverseSpeedPercentTimed.GE_MaxSpeedAndMaxReverseSpeedPercentTimed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent024"
       }
     },
     {
@@ -18225,6 +19188,44 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Stealth.Talent008"
+      }
+    },
+    {
+      "id": "terrapin-talent007",
+      "key": "Gameplay.TalentTree.Terrapin.Talent007",
+      "slug": "terrapin-talent007-tertiary-shells",
+      "name": "Tertiary Shells",
+      "description": "Increases Starting Tertiary Shells by value (+value per point)",
+      "descriptionTemplate": "Increases Starting Tertiary Shells by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "Tertiary Shells are normally only obtainable from Ammunition Zones",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_StartingTertiaryShells.T_UI_Talents_StartingTertiaryShells",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        2
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-startingtertiaryshells-ge-startingtertiaryshells"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingTertiaryShells.GE_StartingTertiaryShells_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-startingtertiaryshells-ge-startingtertiaryshells",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingTertiaryShells.GE_StartingTertiaryShells_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Terrapin.Talent007"
       }
     },
     {
@@ -22047,6 +23048,197 @@
       }
     },
     {
+      "id": "terrapin",
+      "slug": "terrapin",
+      "name": "Terrapin",
+      "vehicleId": "terrapin",
+      "version": 37081,
+      "talentCount": 22,
+      "nodes": [
+        {
+          "talentId": "terrapin-talent002",
+          "tier": 0,
+          "row": 1,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent003",
+          "tier": 0,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent004",
+          "tier": 0,
+          "row": 3,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent005",
+          "tier": 1,
+          "row": 0,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent006",
+          "tier": 1,
+          "row": 1,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent007",
+          "tier": 1,
+          "row": 2,
+          "maxPoints": 1,
+          "isKeystone": false,
+          "prerequisiteIds": [
+            "terrapin-talent003"
+          ]
+        },
+        {
+          "talentId": "terrapin-talent008",
+          "tier": 1,
+          "row": 3,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent009",
+          "tier": 2,
+          "row": 0,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent010",
+          "tier": 2,
+          "row": 1,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent011",
+          "tier": 2,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent012",
+          "tier": 2,
+          "row": 3,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent013",
+          "tier": 3,
+          "row": 0,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent014",
+          "tier": 3,
+          "row": 1,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent015",
+          "tier": 3,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent018",
+          "tier": 4,
+          "row": 1,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent019",
+          "tier": 4,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent020",
+          "tier": 4,
+          "row": 3,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent022",
+          "tier": 5,
+          "row": 1,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent023",
+          "tier": 5,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent024",
+          "tier": 5,
+          "row": 3,
+          "maxPoints": 3,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent026",
+          "tier": 6,
+          "row": 1,
+          "maxPoints": 1,
+          "isKeystone": true,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "terrapin-talent027",
+          "tier": 6,
+          "row": 2,
+          "maxPoints": 1,
+          "isKeystone": true,
+          "prerequisiteIds": []
+        }
+      ],
+      "source": {
+        "file": "Terrapin_TechTree.json"
+      }
+    },
+    {
       "id": "vanguard",
       "slug": "vanguard",
       "name": "Vanguard",
@@ -25126,7 +26318,7 @@
       },
       "modifiers": [
         {
-          "attribute": "CaptureZoneShellsGainedMultiplier",
+          "attribute": "SecondaryShellsGainedMultiplier",
           "attributeSet": "TyrAttributeSetVehicleStats",
           "op": "MultiplyAdditive",
           "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
@@ -25136,15 +26328,6 @@
         },
         {
           "attribute": "StartingSecondaryShellsCount",
-          "attributeSet": "TyrAttributeSetVehicleStats",
-          "op": "MultiplyAdditive",
-          "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
-          "magnitudeType": "CustomCalculationClass",
-          "calculationClass": "/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'",
-          "scalableFloatValue": null
-        },
-        {
-          "attribute": "StartingTertiaryShellsCount",
           "attributeSet": "TyrAttributeSetVehicleStats",
           "op": "MultiplyAdditive",
           "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
@@ -25168,9 +26351,7 @@
       "stackDurationRefreshPolicy": "",
       "stackPeriodResetPolicy": "",
       "tags": [],
-      "ownedTags": [
-        "Gameplay.Abilities.UntilFire"
-      ],
+      "ownedTags": [],
       "removeEffectsWithTags": [],
       "tagRequirements": {
         "application": {
@@ -27620,18 +28801,6 @@
         "key": "Map_Divide",
         "minimapTexture": "/Game/UI/_Shared/Textures/Minimap/T_Minimap_Divide.T_Minimap_Divide",
         "lobbyTexture": "/Game/UI/Loading/Textures/T_UI_Splashart_Map_Divide.T_UI_Splashart_Map_Divide"
-      }
-    },
-    {
-      "id": "dunes",
-      "slug": "dunes",
-      "name": "Dunes",
-      "displayName": "Prototype: Dunes",
-      "status": "prototype",
-      "source": {
-        "key": "Map_Dunes_Rework",
-        "minimapTexture": "/Game/UI/_Shared/Textures/Minimap/T_Minimap_Dunes.T_Minimap_Dunes",
-        "lobbyTexture": "/Game/UI/Loading/Textures/T_UI_Splashart_Map_Dunes.T_UI_Splashart_Map_Dunes"
       }
     },
     {

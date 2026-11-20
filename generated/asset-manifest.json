@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-10-19T14:25:50.904248+00:00",
-  "sourceChangelist": 37952,
+  "generatedAt": "2026-11-20T13:15:07.854787+00:00",
+  "sourceChangelist": 40062,
   "exporter": {
-    "revision": 5,
-    "changelist": 35081
+    "revision": 6,
+    "changelist": 38620
   },
   "vehicleImageIds": [
     "blink",
@@ -21,6 +21,7 @@
     "slow",
     "sonar",
     "stealth",
+    "terrapin",
     "vanguard",
     "vtol",
     "wall"
@@ -41,6 +42,7 @@
     "slow",
     "sonar",
     "stealth",
+    "terrapin",
     "vanguard",
     "vtol",
     "wall"
@@ -62,6 +64,7 @@
     "sentinel",
     "slow",
     "sonar",
+    "terrapin",
     "vanguard",
     "vtol",
     "wall"
@@ -69,7 +72,6 @@
   "mapImageIds": [
     "core",
     "divide",
-    "dunes",
     "fields",
     "glade",
     "ikarus-only",
@@ -454,6 +456,28 @@
     "stealth-talent023",
     "stealth-talent026",
     "stealth-talent027",
+    "terrapin-talent002",
+    "terrapin-talent003",
+    "terrapin-talent004",
+    "terrapin-talent005",
+    "terrapin-talent006",
+    "terrapin-talent007",
+    "terrapin-talent008",
+    "terrapin-talent009",
+    "terrapin-talent010",
+    "terrapin-talent011",
+    "terrapin-talent012",
+    "terrapin-talent013",
+    "terrapin-talent014",
+    "terrapin-talent015",
+    "terrapin-talent018",
+    "terrapin-talent019",
+    "terrapin-talent020",
+    "terrapin-talent022",
+    "terrapin-talent023",
+    "terrapin-talent024",
+    "terrapin-talent026",
+    "terrapin-talent027",
     "vanguard-talent001",
     "vanguard-talent002",
     "vanguard-talent003",
@@ -534,6 +558,7 @@
     "slow",
     "sonar",
     "stealth",
+    "terrapin",
     "vanguard",
     "vtol",
     "wall"
