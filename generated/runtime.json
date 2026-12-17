@@ -1,9 +1,9 @@
 {
   "metadata": {
     "schemaVersion": 1,
-    "generatedAt": "2026-11-20T13:15:07.854787+00:00",
+    "generatedAt": "2026-12-17T00:27:28.556237+00:00",
     "rawSource": "python-export",
-    "sourceChangelist": 40062,
+    "sourceChangelist": 43446,
     "sourceRevisionPolicy": "client-stream-max-have",
     "exporter": {
       "revision": 6,
@@ -342,7 +342,7 @@
         "HullTraverseSpeed": 15,
         "TurretTraverseSpeed": 17,
         "GunTraverseSpeed": 30,
-        "GunMaxDepression": -7.5,
+        "GunMaxDepression": -10,
         "GunMaxElevation": 30,
         "GunMaxHoverTilt": 0,
         "Mass": 100000,
@@ -518,7 +518,7 @@
       "name": "Fuse",
       "classId": "light",
       "classLabel": "Light",
-      "isWorkInProgress": true,
+      "isWorkInProgress": false,
       "selectable": true,
       "weightKg": 14750,
       "stats": {
@@ -579,7 +579,7 @@
       "ability": {
         "name": "Glom Missile",
         "description": "Launch a laser guided missile that gloms onto the first surface hit. Glommed missiles can be shot or glommed with another missile to detonate them for 150 damage. Detonations will chain to any other glommed missiles in the area.",
-        "icon": "/Game/UI/HUD/Textures/T_UI_HUD_KillConfirm.T_UI_HUD_KillConfirm"
+        "icon": "/TyrVehicleVanguard/UI/T_UI_AbilityIcons_Glom.T_UI_AbilityIcons_Glom"
       },
       "loadout": {
         "componentSlotCount": 3,
@@ -594,7 +594,7 @@
       },
       "nativeComponents": [
         {
-          "componentId": "vulnbreaker",
+          "componentId": "muzzledamp",
           "level": 3
         },
         {
@@ -1142,8 +1142,8 @@
         "HullTraverseSpeed": 60,
         "TurretTraverseSpeed": 60,
         "GunTraverseSpeed": 30,
-        "GunMaxDepression": -5,
-        "GunMaxElevation": 5,
+        "GunMaxDepression": -8,
+        "GunMaxElevation": 8,
         "GunMaxHoverTilt": 20,
         "Mass": 11000,
         "ShellVelocity": 1080,
@@ -1209,6 +1209,106 @@
       "source": {
         "tankKey": "Gameplay.Vehicle.Stealth",
         "vehicleUiKey": "Gameplay.Vehicle.Stealth"
+      }
+    },
+    {
+      "id": "burn",
+      "key": "Gameplay.Vehicle.Burn",
+      "slug": "pyre",
+      "name": "Pyre",
+      "classId": "medium",
+      "classLabel": "Medium",
+      "isWorkInProgress": true,
+      "selectable": true,
+      "weightKg": 28000,
+      "stats": {
+        "MaxHealth": 1300,
+        "MaxAbilityResource": 100,
+        "VisionRadius": 400,
+        "DetectionRadius": 25,
+        "ReloadTime": 11,
+        "ClipSize": 1,
+        "IntraClipReloadTime": 2,
+        "AbilityWindUpTime": 2,
+        "AbilityWindDownTime": 0,
+        "AbilityCost": 33,
+        "AbilityCooldown": 20,
+        "ShellDamage": 320,
+        "ShellPenetration": 60,
+        "MaxSpeed": 42,
+        "MaxReverseSpeed": 19,
+        "MaxStrafingSpeed": 0,
+        "AccelerationTime": 5.5,
+        "HullTraverseSpeed": 40,
+        "TurretTraverseSpeed": 19,
+        "GunTraverseSpeed": 20,
+        "GunMaxDepression": -10,
+        "GunMaxElevation": 25,
+        "GunMaxHoverTilt": 0,
+        "Mass": 28000,
+        "ShellVelocity": 500,
+        "BaseDispersionPenalty": 0.1599999964237213,
+        "MovementDispersionPenalty": 1.25,
+        "HullTraverseDispersionPenalty": 1.25,
+        "TurretTraverseDispersionPenalty": 1.25,
+        "FiringDispersionPenalty": 1.5,
+        "DispersionReductionSpeed": 1.2000000476837158,
+        "InitialAbilityResource": 33,
+        "AltAmmoCountOne": 2,
+        "AltAmmoCountTwo": 0,
+        "AltAmmoCountThree": 0,
+        "ProxyVisionRadius": 35,
+        "CamoPercentage": 20,
+        "DifficultyRating": 3,
+        "FirepowerRating": 5,
+        "DurabilityRating": 7,
+        "AbilityRating": 4,
+        "ScoutingRating": 3,
+        "AbilityDuration": 10,
+        "MaxTurretRotation": 360,
+        "NumAmmunitionSlots": 4,
+        "SpottedTime": 7,
+        "CaptureZoneSpeedMultiplier": 1,
+        "SecondaryShellsGainedMultiplier": 1,
+        "TertiaryShellsGainedMultiplier": 1,
+        "StartingSecondaryShellsMultiplier": 1,
+        "StartingTertiaryShellsMultiplier": 1,
+        "ShellSwapTime": 4,
+        "PreciseDispersionTime": 5
+      },
+      "ability": {
+        "name": "Burn",
+        "description": "Burns a target area to disintegrate any bushes and small trees there. Leaves behind scorched ground for 30 seconds that slows ALL tanks traveling over it by 20%.",
+        "icon": "/TyrVehicleBurn/UI/T_UI_AbilityIcons_Burn.T_UI_AbilityIcons_Burn"
+      },
+      "loadout": {
+        "componentSlotCount": 3,
+        "ammoSlotCount": 3,
+        "defaultAmmoIds": [
+          "standard",
+          "standard",
+          "standard"
+        ],
+        "previewAmmoSlot": 0,
+        "talentTreeId": "burn"
+      },
+      "nativeComponents": [
+        {
+          "componentId": "kineticabsorber",
+          "level": 3
+        },
+        {
+          "componentId": "bulkheads",
+          "level": 6
+        },
+        {
+          "componentId": "microplating",
+          "level": 10
+        }
+      ],
+      "source": {
+        "tankKey": "Gameplay.Vehicle.Burn",
+        "vehicleUiKey": "Gameplay.Vehicle.Burn"
       }
     },
     {
@@ -1431,7 +1531,7 @@
         "IntraClipReloadTime": 1,
         "AbilityWindUpTime": 0,
         "AbilityWindDownTime": 3,
-        "AbilityCost": 40,
+        "AbilityCost": 33,
         "AbilityCooldown": 20,
         "ShellDamage": 155,
         "ShellPenetration": 70,
@@ -1531,7 +1631,7 @@
         "IntraClipReloadTime": 1,
         "AbilityWindUpTime": 0,
         "AbilityWindDownTime": 0,
-        "AbilityCost": 33,
+        "AbilityCost": 25,
         "AbilityCooldown": 6,
         "ShellDamage": 125,
         "ShellPenetration": 60,
@@ -1620,7 +1720,7 @@
       "classLabel": "Heavy",
       "isWorkInProgress": true,
       "selectable": true,
-      "weightKg": 55000,
+      "weightKg": 85000,
       "stats": {
         "MaxHealth": 1450,
         "MaxAbilityResource": 100,
@@ -1645,7 +1745,7 @@
         "GunMaxDepression": -10,
         "GunMaxElevation": 25,
         "GunMaxHoverTilt": 0,
-        "Mass": 55000,
+        "Mass": 85000,
         "ShellVelocity": 900,
         "BaseDispersionPenalty": 0.1899999976158142,
         "MovementDispersionPenalty": 1.5,
@@ -1664,7 +1764,7 @@
         "DurabilityRating": 7,
         "AbilityRating": 1,
         "ScoutingRating": 1,
-        "AbilityDuration": 20,
+        "AbilityDuration": 15,
         "MaxTurretRotation": 20,
         "NumAmmunitionSlots": 4,
         "SpottedTime": 7,
@@ -2002,6 +2102,28 @@
       }
     },
     {
+      "id": "impact",
+      "key": "Gameplay.Ammunition.Type.Impact",
+      "slug": "impact",
+      "name": "Impact",
+      "displayName": "Impact",
+      "description": "A refined shell with 7.5% increased damage",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Ammo/T_UI_Icon_Ammo_Impact.T_UI_Icon_Ammo_Impact",
+      "selectable": true,
+      "canLoadSecondary": false,
+      "modifiers": {
+        "damage": 1.0750000476837158,
+        "penetration": 1.0,
+        "reload": 1.0,
+        "dispersion": 1.0,
+        "detection": 1.0,
+        "velocity": 1.0
+      },
+      "source": {
+        "key": "Gameplay.Ammunition.Type.Impact"
+      }
+    },
+    {
       "id": "mobility",
       "key": "Gameplay.Ammunition.Type.Mobility",
       "slug": "mobility",
@@ -2133,6 +2255,28 @@
       },
       "source": {
         "key": "Gameplay.Ammunition.Type.Standard"
+      }
+    },
+    {
+      "id": "technical",
+      "key": "Gameplay.Ammunition.Type.Technical",
+      "slug": "technical",
+      "name": "Technical",
+      "displayName": "Technical",
+      "description": "A complex shell that deals 10% increased damage against modules.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Ammo/T_UI_Icon_Ammo_Technical.T_UI_Icon_Ammo_Technical",
+      "selectable": true,
+      "canLoadSecondary": true,
+      "modifiers": {
+        "damage": 1.0,
+        "penetration": 1.0,
+        "reload": 1.0,
+        "dispersion": 1.0,
+        "detection": 1.0,
+        "velocity": 1.0
+      },
+      "source": {
+        "key": "Gameplay.Ammunition.Type.Technical"
       }
     },
     {
@@ -2300,6 +2444,10 @@
         }
       ],
       "nativeVehicles": [
+        {
+          "vehicleId": "burn",
+          "level": 6
+        },
         {
           "vehicleId": "sonar",
           "level": 6
@@ -3011,7 +3159,7 @@
       ],
       "eventTags": [
         "Gameplay.Event.LoadoutApplied",
-        "Gameplay.Event.WhileAirborne"
+        "Gameplay.Event.WhileAirborneFalling"
       ],
       "effectIds": [
         "ge-components-frictioncapacitorairbornetracker-ge-components-frictioncapacitorairbornetracker",
@@ -3028,7 +3176,7 @@
           "effectPath": "/Game/Blueprints/Abilities/Effects/Components/GE_Components_MaxSpeedFlat.GE_Components_MaxSpeedFlat_C"
         },
         {
-          "eventTag": "Gameplay.Event.WhileAirborne",
+          "eventTag": "Gameplay.Event.WhileAirborneFalling",
           "effectId": "ge-components-frictioncapacitorairbornetracker-ge-components-frictioncapacitorairbornetracker",
           "effectPath": "/Game/Blueprints/Abilities/Effects/Components/GE_Components_FrictionCapacitorAirborneTracker.GE_Components_FrictionCapacitorAirborneTracker_C"
         }
@@ -3184,6 +3332,10 @@
       ],
       "nativeVehicles": [
         {
+          "vehicleId": "burn",
+          "level": 3
+        },
+        {
           "vehicleId": "slow",
           "level": 3
         }
@@ -3228,6 +3380,10 @@
         }
       ],
       "nativeVehicles": [
+        {
+          "vehicleId": "burn",
+          "level": 10
+        },
         {
           "vehicleId": "recall",
           "level": 6
@@ -3333,6 +3489,50 @@
       ],
       "source": {
         "key": "Gameplay.Components.MomentumImparter"
+      }
+    },
+    {
+      "id": "muzzledamp",
+      "key": "Gameplay.Components.MuzzleDamp",
+      "slug": "muzzle-damp",
+      "name": "MUZZLE DAMP",
+      "description": "Reduces the Camouflage drop from firing by <bold>25%",
+      "descriptionTemplate": "Reduces the Camouflage drop from firing by <bold>25%",
+      "valueTokens": [],
+      "icon": "/Game/UI/_Shared/Textures/Icon_Components/Temp/T_UI_Components_MuzzleDamp.T_UI_Components_MuzzleDamp",
+      "categoryId": "scouting",
+      "category": "Scouting",
+      "pointValues": [
+        0.75
+      ],
+      "tagIds": [
+        "Gameplay.Components.Categories.Firepower",
+        "Gameplay.Components.Categories.Scouting"
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-components-shotrevealmultiplier-ge-components-shotrevealmultiplier"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Components/GE_Components_ShotRevealMultiplier.GE_Components_ShotRevealMultiplier_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-components-shotrevealmultiplier-ge-components-shotrevealmultiplier",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Components/GE_Components_ShotRevealMultiplier.GE_Components_ShotRevealMultiplier_C"
+        }
+      ],
+      "nativeVehicles": [
+        {
+          "vehicleId": "vanguard",
+          "level": 3
+        }
+      ],
+      "source": {
+        "key": "Gameplay.Components.MuzzleDamp"
       }
     },
     {
@@ -4294,10 +4494,6 @@
         {
           "vehicleId": "recall",
           "level": 3
-        },
-        {
-          "vehicleId": "vanguard",
-          "level": 3
         }
       ],
       "source": {
@@ -4717,6 +4913,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent019"
+      }
+    },
+    {
+      "id": "burn-talent019",
+      "key": "Gameplay.TalentTree.Burn.Talent019",
+      "slug": "burn-talent019-ability-cost",
+      "name": "Ability Cost",
+      "description": "Reduces Ability Energy Cost by value (-value per point)",
+      "descriptionTemplate": "Reduces Ability Energy Cost by {LevelValueAbs} (-{PointValueAbs} per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_AbilityCost.T_UI_Talents_AbilityCost",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        -1,
+        -2,
+        -3,
+        -4,
+        -5
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-abilitycost-ge-abilitycost"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_AbilityCost.GE_AbilityCost_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-abilitycost-ge-abilitycost",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_AbilityCost.GE_AbilityCost_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent019"
       }
     },
     {
@@ -5869,6 +6107,46 @@
       }
     },
     {
+      "id": "burn-talent010",
+      "key": "Gameplay.TalentTree.Burn.Talent010",
+      "slug": "burn-talent010-base-aiming-dispersion",
+      "name": "Base Aiming Dispersion",
+      "description": "Reduces base Aiming Dispersion by value (-value per point)",
+      "descriptionTemplate": "Reduces base Aiming Dispersion by {LevelValuePercentMultiplyDecrease} (-{PointValuePercentMultiplyDecrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyDecrease",
+        "PointValuePercentMultiplyDecrease"
+      ],
+      "supplementalDescription": "Base Aiming Dispersion is how inaccurate your shot is while stationary and fully aimed.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BaseAimingDispersion.T_UI_Talents_BaseAimingDispersion",
+      "type": "Event",
+      "maxPoints": 3,
+      "pointValues": [
+        0.949999988079071,
+        0.8999999761581421,
+        0.8500000238418579
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-baseaimingdispersion-ge-baseaimingdispersion"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BaseAimingDispersion.GE_BaseAimingDispersion_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-baseaimingdispersion-ge-baseaimingdispersion",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BaseAimingDispersion.GE_BaseAimingDispersion_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent010"
+      }
+    },
+    {
       "id": "bush-talent010",
       "key": "Gameplay.TalentTree.Bush.Talent010",
       "slug": "bush-talent010-base-aiming-dispersion",
@@ -6346,6 +6624,87 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent009"
+      }
+    },
+    {
+      "id": "burn-talent009",
+      "key": "Gameplay.TalentTree.Burn.Talent009",
+      "slug": "burn-talent009-bounce-energy",
+      "name": "Bounce Energy",
+      "description": "Amplifies Energy gain from bouncing enemy shots by value (+value per point)",
+      "descriptionTemplate": "Amplifies Energy gain from bouncing enemy shots by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Bouncing shots generates 0.5% of the blocked value as energy by default",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BounceEnergy2.T_UI_Talents_BounceEnergy2",
+      "type": "Event",
+      "maxPoints": 3,
+      "pointValues": [
+        1.2200000286102295,
+        1.440000057220459,
+        1.659999966621399
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent009"
+      }
+    },
+    {
+      "id": "burn-talent014",
+      "key": "Gameplay.TalentTree.Burn.Talent014",
+      "slug": "burn-talent014-bounce-energy",
+      "name": "Bounce Energy",
+      "description": "Amplifies Energy gain from bouncing enemy shots by value (+value per point)",
+      "descriptionTemplate": "Amplifies Energy gain from bouncing enemy shots by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Bouncing shots generates 0.5% of the blocked value as energy by default",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BounceEnergy2.T_UI_Talents_BounceEnergy2",
+      "type": "Event",
+      "maxPoints": 4,
+      "pointValues": [
+        1.2200000286102295,
+        1.440000057220459,
+        1.659999966621399,
+        1.8799999952316284
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-bounceenergypercentmultiply-ge-bounceenergypercentmultiply",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BounceEnergyPercentMultiply.GE_BounceEnergyPercentMultiply_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent014"
       }
     },
     {
@@ -7054,6 +7413,45 @@
       }
     },
     {
+      "id": "burn-talent013",
+      "key": "Gameplay.TalentTree.Burn.Talent013",
+      "slug": "burn-talent013-damage-dealt-energy",
+      "name": "Damage Dealt Energy",
+      "description": "Amplifies Energy gain from dealing damage by value (+value per point)",
+      "descriptionTemplate": "Amplifies Energy gain from dealing damage by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Dealing damage generates 3.5% of the damage value as energy",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_DamageDealtEnergy.T_UI_Talents_DamageDealtEnergy",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        1.0750000476837158,
+        1.149999976158142
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-damagedealtenergypercentmultiply-ge-damagedealtenergypercentmultiply"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_DamageDealtEnergyPercentMultiply.GE_DamageDealtEnergyPercentMultiply_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-damagedealtenergypercentmultiply-ge-damagedealtenergypercentmultiply",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_DamageDealtEnergyPercentMultiply.GE_DamageDealtEnergyPercentMultiply_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent013"
+      }
+    },
+    {
       "id": "healer-talent024",
       "key": "Gameplay.TalentTree.Healer.Talent024",
       "slug": "healer-talent024-damage-dealt-energy",
@@ -7560,6 +7958,29 @@
       }
     },
     {
+      "id": "burn-talent027",
+      "key": "Gameplay.TalentTree.Burn.Talent027",
+      "slug": "burn-talent027-endless-scorch",
+      "name": "Endless Scorch",
+      "description": "Scorched Ground lasts forever",
+      "descriptionTemplate": "Scorched Ground lasts forever",
+      "valueTokens": [],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BurnKeystone27.T_UI_Talents_BurnKeystone27",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        0.10000000149011612
+      ],
+      "eventTags": [],
+      "effectIds": [],
+      "effectPaths": [],
+      "effectBindings": [],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent027"
+      }
+    },
+    {
       "id": "healer-talent027",
       "key": "Gameplay.TalentTree.Healer.Talent027",
       "slug": "healer-talent027-energizing-shot",
@@ -7737,6 +8158,69 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Vtol.Talent011"
+      }
+    },
+    {
+      "id": "burn-talent026",
+      "key": "Gameplay.TalentTree.Burn.Talent026",
+      "slug": "burn-talent026-flashover",
+      "name": "Flashover",
+      "description": "Activating the burn ability Increases the damage of your next shot by value.",
+      "descriptionTemplate": "Activating the burn ability Increases the damage of your next shot by {LevelValuePercentMultiplyIncrease}.",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_BurnKeystone26.T_UI_Talents_BurnKeystone26",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        1.125
+      ],
+      "eventTags": [
+        "Gameplay.Event.OnCommanderAbilityUse",
+        "Gameplay.Event.OnSlot0Fired",
+        "Gameplay.Event.OnSlot1Fired",
+        "Gameplay.Event.OnSlot2Fired",
+        "Gameplay.Event.OnSlot3Fired"
+      ],
+      "effectIds": [
+        "ge-burnkeystone26shelldamage-ge-burnkeystone26shelldamage",
+        "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamage.GE_BurnKeystone26ShellDamage_C",
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.OnCommanderAbilityUse",
+          "effectId": "ge-burnkeystone26shelldamage-ge-burnkeystone26shelldamage",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamage.GE_BurnKeystone26ShellDamage_C"
+        },
+        {
+          "eventTag": "Gameplay.Event.OnSlot0Fired",
+          "effectId": "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C"
+        },
+        {
+          "eventTag": "Gameplay.Event.OnSlot1Fired",
+          "effectId": "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C"
+        },
+        {
+          "eventTag": "Gameplay.Event.OnSlot2Fired",
+          "effectId": "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C"
+        },
+        {
+          "eventTag": "Gameplay.Event.OnSlot3Fired",
+          "effectId": "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent026"
       }
     },
     {
@@ -8161,6 +8645,48 @@
       }
     },
     {
+      "id": "burn-talent015",
+      "key": "Gameplay.TalentTree.Burn.Talent015",
+      "slug": "burn-talent015-hull-rotation-dispersion",
+      "name": "Hull Rotation Dispersion",
+      "description": "Reduces Hull Rotation Dispersion on aiming by value (-value per point)",
+      "descriptionTemplate": "Reduces Hull Rotation Dispersion on aiming by {LevelValuePercentMultiplyDecrease} (-{PointValuePercentMultiplyDecrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyDecrease",
+        "PointValuePercentMultiplyDecrease"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_TurretRotationDispersion.T_UI_Talents_TurretRotationDispersion",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.9399999976158142,
+        0.8799999952316284,
+        0.8199999928474426,
+        0.7599999904632568,
+        0.699999988079071
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-hulltraversedispersion-ge-hulltraversedispersion"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseDispersion.GE_HullTraverseDispersion_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-hulltraversedispersion-ge-hulltraversedispersion",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseDispersion.GE_HullTraverseDispersion_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent015"
+      }
+    },
+    {
       "id": "ranger-talent006",
       "key": "Gameplay.TalentTree.Ranger.Talent006",
       "slug": "ranger-talent006-hull-rotation-dispersion",
@@ -8284,6 +8810,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent014"
+      }
+    },
+    {
+      "id": "burn-talent007",
+      "key": "Gameplay.TalentTree.Burn.Talent007",
+      "slug": "burn-talent007-hull-rotation-speed",
+      "name": "Hull Rotation Speed",
+      "description": "Increases Hull Rotation Speed by value (+value per point)",
+      "descriptionTemplate": "Increases Hull Rotation Speed by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Hull Rotation Speed is how fast you can rotate your vehicle's hull",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_HullTraverse.T_UI_Talents_HullTraverse",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1.0299999713897705,
+        1.059999942779541,
+        1.090000033378601,
+        1.1200000047683716,
+        1.149999976158142
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-hulltraversespeed-ge-hulltraversespeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseSpeed.GE_HullTraverseSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-hulltraversespeed-ge-hulltraversespeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_HullTraverseSpeed.GE_HullTraverseSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent007"
       }
     },
     {
@@ -9353,6 +9921,48 @@
       }
     },
     {
+      "id": "burn-talent023",
+      "key": "Gameplay.TalentTree.Burn.Talent023",
+      "slug": "burn-talent023-max-gun-depression",
+      "name": "Max Gun Depression",
+      "description": "Increases Max Gun Depression by value degrees (-value per point)",
+      "descriptionTemplate": "Increases Max Gun Depression by {LevelValueAbs} degrees (-{PointValueAbs} per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "Max Gun Depression is how far down your gun can aim.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_GunDepression.T_UI_Talents_GunDepression",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        -0.4000000059604645,
+        -0.800000011920929,
+        -1.2000000476837158,
+        -1.600000023841858,
+        -2
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-gundepression-ge-gundepression"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_GunDepression.GE_GunDepression_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-gundepression-ge-gundepression",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_GunDepression.GE_GunDepression_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent023"
+      }
+    },
+    {
       "id": "bush-talent023",
       "key": "Gameplay.TalentTree.Bush.Talent023",
       "slug": "bush-talent023-max-gun-depression",
@@ -9679,6 +10289,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent013"
+      }
+    },
+    {
+      "id": "burn-talent011",
+      "key": "Gameplay.TalentTree.Burn.Talent011",
+      "slug": "burn-talent011-max-health",
+      "name": "Max Health",
+      "description": "Increases Max Health by value (+value per point)",
+      "descriptionTemplate": "Increases Max Health by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxHealth.T_UI_Talents_MaxHealth",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        46,
+        92,
+        138,
+        184,
+        230
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxhealth-ge-maxhealth"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth.GE_MaxHealth_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxhealth-ge-maxhealth",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxHealth.GE_MaxHealth_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent011"
       }
     },
     {
@@ -10793,6 +11445,48 @@
       }
     },
     {
+      "id": "burn-talent003",
+      "key": "Gameplay.TalentTree.Burn.Talent003",
+      "slug": "burn-talent003-max-speed",
+      "name": "Max Speed",
+      "description": "Increases Max Speed by value kph (+value per point)",
+      "descriptionTemplate": "Increases Max Speed by {LevelValue} kph (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_MaxSpeed.T_UI_Talents_MaxSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.7200000286102295,
+        1.440000057220459,
+        2.1600000858306885,
+        2.880000114440918,
+        3.5999999046325684
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-maxspeedflat-ge-maxspeedflat"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedFlat.GE_MaxSpeedFlat_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-maxspeedflat-ge-maxspeedflat",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_MaxSpeedFlat.GE_MaxSpeedFlat_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent003"
+      }
+    },
+    {
       "id": "bush-talent006",
       "key": "Gameplay.TalentTree.Bush.Talent006",
       "slug": "bush-talent006-max-speed",
@@ -11664,6 +12358,48 @@
       }
     },
     {
+      "id": "burn-talent016",
+      "key": "Gameplay.TalentTree.Burn.Talent016",
+      "slug": "burn-talent016-module-damage",
+      "name": "Module Damage",
+      "description": "Increases damage against modules by value (+value per point)",
+      "descriptionTemplate": "Increases damage against modules by {LevelValuePercent} (+{PointValuePercent} per point)",
+      "valueTokens": [
+        "LevelValuePercent",
+        "PointValuePercent"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ModuleDamage.T_UI_Talents_ModuleDamage",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        0.02800000086426735,
+        0.0560000017285347,
+        0.08399999886751175,
+        0.1120000034570694,
+        0.14000000059604645
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-moduledamagepercent-ge-moduledamagepercent"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ModuleDamagePercent.GE_ModuleDamagePercent_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-moduledamagepercent-ge-moduledamagepercent",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ModuleDamagePercent.GE_ModuleDamagePercent_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent016"
+      }
+    },
+    {
       "id": "canopener-talent022",
       "key": "Gameplay.TalentTree.CanOpener.Talent022",
       "slug": "canopener-talent022-module-damage",
@@ -12073,6 +12809,44 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Blink.Talent011"
+      }
+    },
+    {
+      "id": "burn-talent017",
+      "key": "Gameplay.TalentTree.Burn.Talent017",
+      "slug": "burn-talent017-module-damage-energy",
+      "name": "Module Damage Energy",
+      "description": "Damaging an enemy module generates value Energy (+value per point)",
+      "descriptionTemplate": "Damaging an enemy module generates {LevelValue} Energy (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ModuleDamageEnergy.T_UI_Talents_ModuleDamageEnergy",
+      "type": "Event",
+      "maxPoints": 1,
+      "pointValues": [
+        2
+      ],
+      "eventTags": [
+        "Gameplay.Event.OnHitModule"
+      ],
+      "effectIds": [
+        "ge-grantenergy-ge-grantenergy"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_GrantEnergy.GE_GrantEnergy_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.OnHitModule",
+          "effectId": "ge-grantenergy-ge-grantenergy",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_GrantEnergy.GE_GrantEnergy_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent017"
       }
     },
     {
@@ -12816,6 +13590,45 @@
       }
     },
     {
+      "id": "burn-talent002",
+      "key": "Gameplay.TalentTree.Burn.Talent002",
+      "slug": "burn-talent002-precision-aiming",
+      "name": "Precision Aiming",
+      "description": "Reduces time to enter Precision Aiming by value seconds (-value seconds per point)",
+      "descriptionTemplate": "Reduces time to enter Precision Aiming by {LevelValueAbs} seconds (-{PointValueAbs} seconds per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_PrecisionAimingSpeed.T_UI_Talents_PrecisionAimingSpeed",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        -1,
+        -2
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-precisedispersiontime-ge-precisedispersiontime"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_PreciseDispersionTime.GE_PreciseDispersionTime_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-precisedispersiontime-ge-precisedispersiontime",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_PreciseDispersionTime.GE_PreciseDispersionTime_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent002"
+      }
+    },
+    {
       "id": "bush-talent014",
       "key": "Gameplay.TalentTree.Bush.Talent014",
       "slug": "bush-talent014-precision-aiming",
@@ -13416,7 +14229,7 @@
         3
       ],
       "eventTags": [
-        "Gameplay.Event.WhileAirborne"
+        "Gameplay.Event.WhileAirborneFalling"
       ],
       "effectIds": [
         "ge-rangerkeystoneregenerativesuspensiontracker-ge-rangerkeystoneregenerativesuspensiontracker"
@@ -13426,7 +14239,7 @@
       ],
       "effectBindings": [
         {
-          "eventTag": "Gameplay.Event.WhileAirborne",
+          "eventTag": "Gameplay.Event.WhileAirborneFalling",
           "effectId": "ge-rangerkeystoneregenerativesuspensiontracker-ge-rangerkeystoneregenerativesuspensiontracker",
           "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_RangerKeystoneRegenerativeSuspensionTracker.GE_RangerKeystoneRegenerativeSuspensionTracker_C"
         }
@@ -13517,6 +14330,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent022"
+      }
+    },
+    {
+      "id": "burn-talent018",
+      "key": "Gameplay.TalentTree.Burn.Talent018",
+      "slug": "burn-talent018-reload-time",
+      "name": "Reload Time",
+      "description": "Reduces Reload Time by value seconds (-value seconds per point)",
+      "descriptionTemplate": "Reduces Reload Time by {LevelValueAbs} seconds (-{PointValueAbs} seconds per point)",
+      "valueTokens": [
+        "LevelValueAbs",
+        "PointValueAbs"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ReloadTime.T_UI_Talents_ReloadTime",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        -0.18000000715255737,
+        -0.36000001430511475,
+        -0.5400000214576721,
+        -0.7200000286102295,
+        -0.8999999761581421
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-reloadtime-ge-reloadtime"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ReloadTime.GE_ReloadTime_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-reloadtime-ge-reloadtime",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ReloadTime.GE_ReloadTime_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent018"
       }
     },
     {
@@ -14462,6 +15317,48 @@
       }
     },
     {
+      "id": "burn-talent004",
+      "key": "Gameplay.TalentTree.Burn.Talent004",
+      "slug": "burn-talent004-secondary-shells",
+      "name": "Secondary Shells",
+      "description": "Increases Starting Secondary Shells by value (+value per point)",
+      "descriptionTemplate": "Increases Starting Secondary Shells by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "Your vehicle starts each match with 2 Secondary Shells baseline. Vehicles with larger clip sizes receive more shells",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_StartingSecondaryShells.T_UI_Talents_StartingSecondaryShells",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-startingsecondaryshells-ge-startingsecondaryshells"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingSecondaryShells.GE_StartingSecondaryShells_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-startingsecondaryshells-ge-startingsecondaryshells",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingSecondaryShells.GE_StartingSecondaryShells_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent004"
+      }
+    },
+    {
       "id": "bush-talent005",
       "key": "Gameplay.TalentTree.Bush.Talent005",
       "slug": "bush-talent005-secondary-shells",
@@ -15201,7 +16098,7 @@
       "type": "Event",
       "maxPoints": 1,
       "pointValues": [
-        6
+        10
       ],
       "eventTags": [
         "Gameplay.Event.LoadoutApplied"
@@ -15295,6 +16192,48 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Brawler.Talent012"
+      }
+    },
+    {
+      "id": "burn-talent022",
+      "key": "Gameplay.TalentTree.Burn.Talent022",
+      "slug": "burn-talent022-shell-damage",
+      "name": "Shell Damage",
+      "description": "Increases base Shell Damage by value (+value per point)",
+      "descriptionTemplate": "Increases base Shell Damage by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ShellDamage.T_UI_Talents_ShellDamage",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        2.5,
+        5,
+        7.5,
+        10,
+        12.5
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-shelldamage-ge-shelldamage"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellDamage.GE_ShellDamage_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-shelldamage-ge-shelldamage",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellDamage.GE_ShellDamage_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent022"
       }
     },
     {
@@ -16356,6 +17295,45 @@
       ],
       "source": {
         "key": "Gameplay.TalentTree.Wall.Talent008"
+      }
+    },
+    {
+      "id": "burn-talent012",
+      "key": "Gameplay.TalentTree.Burn.Talent012",
+      "slug": "burn-talent012-shell-velocity",
+      "name": "Shell Velocity",
+      "description": "Increases base Shell Velocity by value (+value per point)",
+      "descriptionTemplate": "Increases base Shell Velocity by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Shell Velocity is how fast your shells travel.",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_ShellVelocity.T_UI_Talents_ShellVelocity",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        1.1799999475479126,
+        1.3600000143051147
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-shellvelocity-ge-shellvelocity"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellVelocity.GE_ShellVelocity_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-shellvelocity-ge-shellvelocity",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_ShellVelocity.GE_ShellVelocity_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent012"
       }
     },
     {
@@ -18658,6 +19636,45 @@
       }
     },
     {
+      "id": "burn-talent008",
+      "key": "Gameplay.TalentTree.Burn.Talent008",
+      "slug": "burn-talent008-tertiary-shells",
+      "name": "Tertiary Shells",
+      "description": "Increases Starting Tertiary Shells by value (+value per point)",
+      "descriptionTemplate": "Increases Starting Tertiary Shells by {LevelValue} (+{PointValue} per point)",
+      "valueTokens": [
+        "LevelValue",
+        "PointValue"
+      ],
+      "supplementalDescription": "Tertiary Shells are normally only obtainable from Ammunition Zones",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_StartingTertiaryShells.T_UI_Talents_StartingTertiaryShells",
+      "type": "Event",
+      "maxPoints": 2,
+      "pointValues": [
+        2,
+        4
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-startingtertiaryshells-ge-startingtertiaryshells"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingTertiaryShells.GE_StartingTertiaryShells_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-startingtertiaryshells-ge-startingtertiaryshells",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_StartingTertiaryShells.GE_StartingTertiaryShells_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent008"
+      }
+    },
+    {
       "id": "bush-talent009",
       "key": "Gameplay.TalentTree.Bush.Talent009",
       "slug": "bush-talent009-tertiary-shells",
@@ -19907,6 +20924,48 @@
       }
     },
     {
+      "id": "burn-talent006",
+      "key": "Gameplay.TalentTree.Burn.Talent006",
+      "slug": "burn-talent006-turret-rotation-speed",
+      "name": "Turret Rotation Speed",
+      "description": "Increases Turret Rotation Speed by value (+value per point)",
+      "descriptionTemplate": "Increases Turret Rotation Speed by {LevelValuePercentMultiplyIncrease} (+{PointValuePercentMultiplyIncrease} per point)",
+      "valueTokens": [
+        "LevelValuePercentMultiplyIncrease",
+        "PointValuePercentMultiplyIncrease"
+      ],
+      "supplementalDescription": "Turret Rotation Speed is how fast you can rotate your vehicle's turret",
+      "icon": "/Game/UI/_Shared/Textures/Icon_Talents/Temp/T_UI_Talents_TurretTraverseSpeed.T_UI_Talents_TurretTraverseSpeed",
+      "type": "Event",
+      "maxPoints": 5,
+      "pointValues": [
+        1.0499999523162842,
+        1.100000023841858,
+        1.149999976158142,
+        1.2000000476837158,
+        1.25
+      ],
+      "eventTags": [
+        "Gameplay.Event.LoadoutApplied"
+      ],
+      "effectIds": [
+        "ge-turrettraversespeed-ge-turrettraversespeed"
+      ],
+      "effectPaths": [
+        "/Game/Blueprints/Abilities/Effects/Talents/GE_TurretTraverseSpeed.GE_TurretTraverseSpeed_C"
+      ],
+      "effectBindings": [
+        {
+          "eventTag": "Gameplay.Event.LoadoutApplied",
+          "effectId": "ge-turrettraversespeed-ge-turrettraversespeed",
+          "effectPath": "/Game/Blueprints/Abilities/Effects/Talents/GE_TurretTraverseSpeed.GE_TurretTraverseSpeed_C"
+        }
+      ],
+      "source": {
+        "key": "Gameplay.TalentTree.Burn.Talent006"
+      }
+    },
+    {
       "id": "bush-talent001",
       "key": "Gameplay.TalentTree.Bush.Talent001",
       "slug": "bush-talent001-turret-rotation-speed",
@@ -20626,6 +21685,183 @@
       ],
       "source": {
         "file": "Brawler_TechTree.json"
+      }
+    },
+    {
+      "id": "burn",
+      "slug": "burn",
+      "name": "Burn",
+      "vehicleId": "burn",
+      "version": 40585,
+      "talentCount": 20,
+      "nodes": [
+        {
+          "talentId": "burn-talent002",
+          "tier": 0,
+          "row": 1,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent003",
+          "tier": 0,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent004",
+          "tier": 0,
+          "row": 3,
+          "maxPoints": 3,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent006",
+          "tier": 1,
+          "row": 1,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent007",
+          "tier": 1,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent008",
+          "tier": 1,
+          "row": 3,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": [
+            "burn-talent004"
+          ]
+        },
+        {
+          "talentId": "burn-talent010",
+          "tier": 2,
+          "row": 1,
+          "maxPoints": 3,
+          "isKeystone": false,
+          "prerequisiteIds": [
+            "burn-talent006"
+          ]
+        },
+        {
+          "talentId": "burn-talent011",
+          "tier": 2,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent012",
+          "tier": 2,
+          "row": 3,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent013",
+          "tier": 3,
+          "row": 0,
+          "maxPoints": 2,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent014",
+          "tier": 3,
+          "row": 1,
+          "maxPoints": 4,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent015",
+          "tier": 3,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent016",
+          "tier": 3,
+          "row": 3,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent017",
+          "tier": 4,
+          "row": 0,
+          "maxPoints": 1,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent018",
+          "tier": 4,
+          "row": 1,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent019",
+          "tier": 4,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent022",
+          "tier": 5,
+          "row": 1,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent023",
+          "tier": 5,
+          "row": 2,
+          "maxPoints": 5,
+          "isKeystone": false,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent026",
+          "tier": 6,
+          "row": 1,
+          "maxPoints": 1,
+          "isKeystone": true,
+          "prerequisiteIds": []
+        },
+        {
+          "talentId": "burn-talent027",
+          "tier": 6,
+          "row": 2,
+          "maxPoints": 1,
+          "isKeystone": true,
+          "prerequisiteIds": []
+        }
+      ],
+      "source": {
+        "file": "Burn_TechTree.json"
       }
     },
     {
@@ -24150,6 +25386,86 @@
       "gameplayCues": []
     },
     {
+      "id": "ge-burnkeystone26shelldamage-ge-burnkeystone26shelldamage",
+      "path": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamage.GE_BurnKeystone26ShellDamage_C",
+      "durationPolicy": "Infinite",
+      "durationMagnitude": "(ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\"),AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()),CustomMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()),SetByCallerMagnitude=(DataTag=()))",
+      "period": "(Curve=(),RegistryType=\"None\")",
+      "chanceToApply": "(Value=1.000000,Curve=(),RegistryType=\"None\")",
+      "stackingType": "AggregateByTarget",
+      "stackLimit": 1,
+      "stackDurationRefreshPolicy": "",
+      "stackPeriodResetPolicy": "",
+      "tags": [],
+      "ownedTags": [],
+      "removeEffectsWithTags": [],
+      "tagRequirements": {
+        "application": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "ongoing": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "removal": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        }
+      },
+      "modifiers": [
+        {
+          "attribute": "ShellDamage",
+          "attributeSet": "TyrAttributeSetVehicleStats",
+          "op": "MultiplyAdditive",
+          "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrTalentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
+          "magnitudeType": "CustomCalculationClass",
+          "calculationClass": "/Script/CoreUObject.Class'/Script/Tyr.TyrTalentMagCalculation'",
+          "scalableFloatValue": null
+        }
+      ],
+      "executions": [],
+      "gameplayCues": []
+    },
+    {
+      "id": "ge-burnkeystone26shelldamageremover-ge-burnkeystone26shelldamageremover",
+      "path": "/Game/Blueprints/Abilities/Effects/Talents/GE_BurnKeystone26ShellDamageRemover.GE_BurnKeystone26ShellDamageRemover_C",
+      "durationPolicy": "Instant",
+      "durationMagnitude": "(ScalableFloatMagnitude=(Value=1.000000,Curve=(),RegistryType=\"None\"),AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()),CustomMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()),SetByCallerMagnitude=(DataTag=()))",
+      "period": "(Curve=(),RegistryType=\"None\")",
+      "chanceToApply": "(Value=1.000000,Curve=(),RegistryType=\"None\")",
+      "stackingType": "AggregateByTarget",
+      "stackLimit": 1,
+      "stackDurationRefreshPolicy": "",
+      "stackPeriodResetPolicy": "",
+      "tags": [],
+      "ownedTags": [],
+      "removeEffectsWithTags": [],
+      "tagRequirements": {
+        "application": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "ongoing": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "removal": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        }
+      },
+      "modifiers": [],
+      "executions": [],
+      "gameplayCues": []
+    },
+    {
       "id": "ge-camouflage-additive-ge-camouflage-additive",
       "path": "/Game/Blueprints/Abilities/Effects/Talents/GE_Camouflage_Additive.GE_Camouflage_Additive_C",
       "durationPolicy": "Infinite",
@@ -25599,7 +26915,9 @@
           "tagQuery": null
         },
         "ongoing": {
-          "requiredTags": [],
+          "requiredTags": [
+            "Gameplay.Event.WhileReloading"
+          ],
           "ignoredTags": [],
           "tagQuery": null
         },
@@ -26328,6 +27646,51 @@
         },
         {
           "attribute": "StartingSecondaryShellsCount",
+          "attributeSet": "TyrAttributeSetVehicleStats",
+          "op": "MultiplyAdditive",
+          "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
+          "magnitudeType": "CustomCalculationClass",
+          "calculationClass": "/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'",
+          "scalableFloatValue": null
+        }
+      ],
+      "executions": [],
+      "gameplayCues": []
+    },
+    {
+      "id": "ge-components-shotrevealmultiplier-ge-components-shotrevealmultiplier",
+      "path": "/Game/Blueprints/Abilities/Effects/Components/GE_Components_ShotRevealMultiplier.GE_Components_ShotRevealMultiplier_C",
+      "durationPolicy": "Infinite",
+      "durationMagnitude": "(ScalableFloatMagnitude=(Value=2.000000,Curve=(),RegistryType=\"None\"),AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()),CustomMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()),SetByCallerMagnitude=(DataTag=()))",
+      "period": "(Curve=(),RegistryType=\"None\")",
+      "chanceToApply": "(Value=1.000000,Curve=(),RegistryType=\"None\")",
+      "stackingType": "AggregateBySource",
+      "stackLimit": 1,
+      "stackDurationRefreshPolicy": "",
+      "stackPeriodResetPolicy": "",
+      "tags": [],
+      "ownedTags": [],
+      "removeEffectsWithTags": [],
+      "tagRequirements": {
+        "application": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "ongoing": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        },
+        "removal": {
+          "requiredTags": [],
+          "ignoredTags": [],
+          "tagQuery": null
+        }
+      },
+      "modifiers": [
+        {
+          "attribute": "ShotRevealMultiplier",
           "attributeSet": "TyrAttributeSetVehicleStats",
           "op": "MultiplyAdditive",
           "magnitude": "MagnitudeCalculationType=CustomCalculationClass | ScalableFloatMagnitude=(Curve=(),RegistryType=\"None\") | AttributeBasedMagnitude=(Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),BackingAttribute=(AttributeToCapture=()),AttributeCurve=(),SourceTagFilter=(),TargetTagFilter=()) | CustomMagnitude=(CalculationClassMagnitude=\"/Script/CoreUObject.Class'/Script/Tyr.TyrComponentMagCalculation'\",Coefficient=(Value=1.000000,Curve=(),RegistryType=\"None\"),PreMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),PostMultiplyAdditiveValue=(Curve=(),RegistryType=\"None\"),FinalLookupCurve=()) | SetByCallerMagnitude=(DataTag=())",
@@ -28801,6 +30164,18 @@
         "key": "Map_Divide",
         "minimapTexture": "/Game/UI/_Shared/Textures/Minimap/T_Minimap_Divide.T_Minimap_Divide",
         "lobbyTexture": "/Game/UI/Loading/Textures/T_UI_Splashart_Map_Divide.T_UI_Splashart_Map_Divide"
+      }
+    },
+    {
+      "id": "expanse",
+      "slug": "expanse",
+      "name": "Expanse",
+      "displayName": "Expanse",
+      "status": "released",
+      "source": {
+        "key": "Map_Expanse",
+        "minimapTexture": "/Game/UI/_Shared/Textures/Minimap/T_Minimap_Expanse.T_Minimap_Expanse",
+        "lobbyTexture": "/Game/UI/Loading/Textures/T_UI_Splashart_Map_Expanse.T_UI_Splashart_Map_Expanse"
       }
     },
     {
